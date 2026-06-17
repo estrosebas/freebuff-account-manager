@@ -1,6 +1,6 @@
 {
   "name": "freebuff-account-manager",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "TUI para gestionar multiples cuentas de Freebuff desde la terminal",
   "type": "module",
   "license": "GPL-3.0-only",
@@ -27,7 +27,7 @@
   },
   "scripts": {
     "start": "bun run src/index.tsx",
-    "build": "bun build ./src/index.tsx --outdir ./dist --target node",
+    "build": "bun build ./src/index.tsx --outdir ./dist --target bun",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "bun run build"
   },
