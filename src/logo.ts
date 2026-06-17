@@ -1,15 +1,28 @@
-import figlet from 'figlet'
+// ─── Logo banners (hardcoded - generated with figlet) ────────────
 
-// ─── Logo helper (genera ASCII art en tiempo real) ────────────
-export function generateLogo(text: string, font: string = 'ANSI Shadow'): string[] {
-  try {
-    const art = figlet.textSync(text, { font })
-    return art.split('\n').filter(l => l.length > 0)
-  } catch {
-    return [`--- ${text} ---`]
-  }
-}
+// figlet.textSync('FB - SSwitcher', { font: 'ANSI Shadow' })
+export const FULL_LOGO = [
+  '███████╗██████╗               ███████╗███████╗██╗    ██╗██║████████╗ ██████╗██╗  ██╗███████╗██████╗ ',
+  '██╔════╝██╔══██╗              ██╔════╝██╔════╝██║    ██║██║╚══██╔══╝██╔════╝██║  ██║██╔════╝██╔══██╗',
+  '█████╗  ██████╔╝    █████╗    ███████╗███████╗██║ █╗ ██║██║   ██║   ██║     ███████║█████╗  ██████╔╝',
+  '██╔══╝  ██╔══██╗    ╚════╝    ╚════██║╚════██║██║███╗██║██║   ██║   ██║     ██╔══██║██╔══╝  ██╔══██╗',
+  '██║     ██████╔╝              ███████║███████║╚███╔███╔╝██║   ██║   ╚██████╗██║  ██║███████╗██║  ██║',
+  '╚═╝     ╚═════╝               ╚══════╝╚══════╝ ╚══╝╚══╝ ╚═╝   ╚═╝    ╚═════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝',
+]
 
-export const FULL_LOGO = generateLogo('FB - SSwitcher')
-export const COMPACT_LOGO = generateLogo('FB - SSwitcher', 'Small')
-export const TEXT_LOGO = generateLogo('FB - SSwitcher', 'Standard')
+// figlet.textSync('FB - SSwitcher', { font: 'Small' })
+export const COMPACT_LOGO = [
+  '  ___ ___         ___ ___        _ _      _            ',
+  ' | __| _ )  ___  / __/ __|_ __ _(_) |_ __| |_  ___ _ _ ',
+  ' | _|| _ \\ |___| \\__ \\__ \\ V  V / |  _/ _| \' \\/ -_) \'_|',
+  ' |_| |___/       |___/___/\\_/\\_/|_|\\__\\__|_||_\\___|_|  ',
+]
+
+// figlet.textSync('FB - SSwitcher', { font: 'Standard' })
+export const TEXT_LOGO = [
+  '  _____ ____            ____ ____          _ _       _               ',
+  ' |  ___| __ )          / ___/ ___|_      _(_) |_ ___| |__   ___ _ __ ',
+  ' | |_  |  _ \\   _____  \\___ \\___ \\ \\ /\\ / / | __/ __| \'_ \\ / _ \\ \'__|',
+  ' |  _| | |_) | |_____| ___) |__) \\ V  V /| | || (__| | | |  __/ |   ',
+  ' |_|   |____/          |____/____/ \\_/\\_/ |_|\\__\\___|_| |_|\\___|_|   ',
+]

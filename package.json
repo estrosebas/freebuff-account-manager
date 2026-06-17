@@ -39,11 +39,9 @@
   "dependencies": {
     "@opentui/core": "0.2.2",
     "@opentui/react": "0.2.2",
-    "figlet": "^1.11.0",
     "react": "^19.0.0"
   },
   "devDependencies": {
-    "@types/figlet": "^1.7.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "typescript": "^5.7.0"
