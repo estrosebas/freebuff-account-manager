@@ -1,0 +1,53 @@
+{
+  "name": "freebuff-account-manager",
+  "version": "1.0.0",
+  "description": "TUI para gestionar multiples cuentas de Freebuff desde la terminal",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "estrosebas",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/estrosebas/freebuff-account-manager.git"
+  },
+  "homepage": "https://github.com/estrosebas/freebuff-account-manager#readme",
+  "bugs": {
+    "url": "https://github.com/estrosebas/freebuff-account-manager/issues"
+  },
+  "keywords": [
+    "freebuff",
+    "account",
+    "manager",
+    "tui",
+    "terminal",
+    "opentui",
+    "cli"
+  ],
+  "bin": {
+    "fbacc": "./dist/index.js"
+  },
+  "scripts": {
+    "start": "bun run src/index.tsx",
+    "build": "bun build ./src/index.tsx --outdir ./dist --target node",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run build"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opentui/core": "0.2.2",
+    "@opentui/react": "0.2.2",
+    "@types/figlet": "^1.7.0",
+    "figlet": "^1.11.0",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
