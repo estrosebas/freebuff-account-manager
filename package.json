@@ -1,6 +1,6 @@
 {
   "name": "freebuff-account-manager",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "TUI para gestionar multiples cuentas de Freebuff desde la terminal",
   "type": "module",
   "license": "GPL-3.0-only",
