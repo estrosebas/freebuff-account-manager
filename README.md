@@ -1,56 +1,51 @@
 # Freebuff Account Manager
 
-> **fbacc** — Gestiona múltiples cuentas de Freebuff desde tu terminal con una interfaz TUI moderna construida con [OpenTUI](https://github.com/opentui/react).
+> **fbacc** — Manage multiple Freebuff accounts from your terminal with a modern TUI built with [OpenTUI](https://github.com/opentui/react).
+>
+> **fbacc** — Gestiona multiples cuentas de Freebuff desde tu terminal con una interfaz TUI moderna construida con [OpenTUI](https://github.com/opentui/react).
 
 ![License](https://img.shields.io/github/license/estrosebas/freebuff-account-manager)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue)
 ![Bun](https://img.shields.io/badge/Bun-1.x-black)
 
-## ✨ Funcionalidades
+---
 
-- **Extraer sesión** — Guarda la sesión activa de Freebuff con un nombre personalizado
-- **Restaurar cuenta** — Cambia entre cuentas guardadas al instante
-- **Renombrar cuentas** — Cambia el nombre de tus cuentas guardadas
-- **Ver quota de API** — Muestra el uso de sesiones del día por modelo
-- **Cerrar sesión** — Limpia la sesión activa para iniciar sesión manualmente
-- **Eliminar cuentas** — Borra cuentas guardadas permanentemente
+## Features / Funcionalidades
 
-## 🖥️ Captura
+- **Extract session / Extraer sesion** — Save the active Freebuff session with a custom name / Guarda la sesion activa de Freebuff con un nombre personalizado
+- **Restore account / Restaurar cuenta** — Switch between saved accounts instantly / Cambia entre cuentas guardadas al instante
+- **Rename accounts / Renombrar cuentas** — Change the name of your saved accounts / Cambia el nombre de tus cuentas guardadas
+- **View API quota / Ver quota de API** — Check your daily session usage per model / Muestra el uso de sesiones del dia por modelo
+- **Logout / Cerrar sesion** — Clear the active session to log in manually / Limpia la sesion activa para iniciar sesion manualmente
+- **Delete accounts / Eliminar cuentas** — Permanently remove saved accounts / Borra cuentas guardadas permanentemente
 
-```
-╔══════════════════════════════════════════╗
-║  ███████████████████████████████████     ║
-║  ███████████████████████████████████     ║
-║  ███████████████████████████████████     ║
-║        FB - SSwitcher (ANSI Shadow)      ║
-╚══════════════════════════════════════════╝
+---
 
-  ● Sesión activa: usuario@freebuff.com
-  3 cuenta(s) guardada(s) en total
+## Screenshot / Captura
 
-  ➤ Extraer sesion actual
-    Restaurar cuenta guardada
-    Ver cuentas guardadas
-    ...
+![Freebuff Account Manager](images/foto-menu.png)
 
-  ↑↓ Navegar · Enter seleccionar · Esc/q Salir
-```
+---
 
-## 📦 Instalación
+## Installation / Instalacion
 
-### Requisitos
+### Requirements / Requisitos
 
 - [Bun](https://bun.sh/) v1.x
-- Freebuff CLI instalado
+- Freebuff CLI installed / Freebuff CLI instalado
 
-### Global (via npm)
+### Global (via npm) / Global (via npm)
 
 ```bash
 npm install -g freebuff-account-manager
 fbacc
 ```
 
-### Local (desarrollo)
+After this, just type `fbacc` anywhere in your terminal. No profile setup needed.
+
+Despues de esto, solo escribe `fbacc` en cualquier terminal. No necesitas configurar el profile.
+
+### Local (development / desarrollo)
 
 ```bash
 git clone https://github.com/estrosebas/freebuff-account-manager.git
@@ -59,34 +54,32 @@ bun install
 bun run start
 ```
 
-### PowerShell Profile
+---
 
-Agrega esto a tu `$PROFILE` para lanzarlo desde cualquier lado:
+## Controls / Controles
 
-```powershell
-function fbacc { pushd "$env:USERPROFILE\Desktop\freebuff-account-manager"; bun run start; popd }
-```
-
-## ⌨️ Controles
-
-| Tecla | Acción |
+| Key / Tecla | Action / Accion |
 |---|---|
-| `↑` / `↓` | Navegar entre opciones |
-| `Enter` | Seleccionar / Confirmar |
-| `Esc` | Volver / Cancelar |
-| `q` | Salir de la aplicación |
+| `Up` / `Down` (`↑` / `↓`) | Navigate options / Navegar entre opciones |
+| `Enter` | Select / Confirm / Seleccionar / Confirmar |
+| `Esc` | Go back / Cancel / Volver / Cancelar |
+| `q` | Quit / Salir de la aplicacion |
 
-## 🧩 Stack
+---
+
+## Stack / Tecnologias
 
 - **Runtime:** [Bun](https://bun.sh/)
 - **UI:** [OpenTUI](https://opentui.com/) (React-based TUI framework)
-- **Lenguaje:** TypeScript 5.7
+- **Language / Lenguaje:** TypeScript 5.7
 - **ASCII Art:** [figlet](https://www.npmjs.com/package/figlet)
 
-## 📄 Licencia
+---
 
-GNU General Public License v3.0 — ver [LICENSE](LICENSE).
+## License / Licencia
 
-## 👤 Autor
+GNU General Public License v3.0 — see [LICENSE](LICENSE) / ver [LICENSE](LICENSE).
+
+## Author / Autor
 
 **estrosebas** — [GitHub](https://github.com/estrosebas)

@@ -1,6 +1,6 @@
 {
   "name": "freebuff-account-manager",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "TUI para gestionar multiples cuentas de Freebuff desde la terminal",
   "type": "module",
   "license": "GPL-3.0-only",
@@ -23,7 +23,7 @@
     "cli"
   ],
   "bin": {
-    "fbacc": "./dist/index.js"
+    "fbacc": "./bin/cli.js"
   },
   "scripts": {
     "start": "bun run src/index.tsx",
@@ -39,11 +39,12 @@
   "dependencies": {
     "@opentui/core": "0.2.2",
     "@opentui/react": "0.2.2",
-    "@types/figlet": "^1.7.0",
     "figlet": "^1.11.0",
     "react": "^19.0.0"
   },
   "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "typescript": "^5.7.0"
   },
